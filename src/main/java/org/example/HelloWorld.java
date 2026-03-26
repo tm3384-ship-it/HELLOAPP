@@ -1,9 +1,15 @@
-public class HelloWorld {
+public class HelloWorld{
     public static void main(String[] args) {
+        String name;
+
+        // Check if user provided a command-line argument
         if (args.length > 0) {
-            System.out.println("Hello " + args[0]);
+            name = args[0];
         } else {
-            System.out.println("Hello User");
+            name = "World"; // default value
         }
+
+        // Print greeting
+        System.out.println("Hello, " + name + "!");
     }
 }
